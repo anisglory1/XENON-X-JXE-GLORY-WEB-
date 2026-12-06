@@ -1,0 +1,24 @@
+{
+  "admin": {
+    "password": "4133a26cd385d3f5023254907c94242b3ce0a260143620c3dd9da48b0ca81e9e",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796527102.210893
+  },
+  "khanki": {
+    "password": "1202aaed7a37ca8ceed898bc3344fb90530f255a4a94cde53a3d8392c4df4d78",
+    "is_admin": false,
+    "credits": 16,
+    "guilds": [
+      {
+        "guild_id": "3108014019",
+        "clan_id": "3108014019",
+        "count": 4,
+        "region": "BD",
+        "at": 1796527192.181001
+      }
+    ],
+    "created": 1796527177.77045
+  }
+}
